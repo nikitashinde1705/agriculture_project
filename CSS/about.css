@@ -1,0 +1,69 @@
+*{
+    font-family: Arial, sans-serif;
+}
+/* header section */
+header{
+
+    background-color:#2E7D32 ;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    font-family: Arial, sans-serif;
+    text-shadow: 2px 2px 0 black;
+    
+}
+
+nav  {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* about body */
+
+.about_body h3{
+    font-size: 28px;
+    color: #2E7D32;
+}
+.about_body img{
+    width: 450px;
+    
+}
+
+/* mission section */
+.mission-section{
+    background-color: #F5F5F5;
+}
+
+ /* Serve section */
+ .serve-section{
+    background-color: #E8F5E9;
+ }
+
+
+ /* Join section */
+ .join-section{
+    background-color: #F5F5F5;
+
+ }
